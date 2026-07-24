@@ -1,0 +1,10 @@
+# MangoPay (망고페이) — 한국 결제 서비스 개발자 문서
+
+> 망고페이는 한국의 VAN(나이스정보통신) 기반 결제 서비스예요. 가맹점이 카드사에 직접 가맹(카드사 직정산)하는 구조로, 링크결제·청구서·앱카드·간편결제를 제공해요. 유럽의 Mangopay(mangopay.com)와는 다른 회사예요.
+
+## 문서
+- [개발자 문서 홈](https://docs.mangopay.co.kr/): API 2.0 준비 중
+- [서비스 소개](https://www.mangopay.co.kr/): 망고페이 서비스 홈
+
+## 운영사
+- MP Solutions (엠피솔루션스): https://mpsolutions.kr
